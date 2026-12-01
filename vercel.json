@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/proposal", "destination": "/api/proposal.js" },
+    { "source": "/api/cli", "destination": "/api/cli.js" }
+  ]
+}
